@@ -1,0 +1,13 @@
+# TanStack Start + Vite + Nitro (node-server preset) app.
+# Nitro writes the deployable server bundle to `.output/`, not the
+# generic `/app/dist` Railpack expects by default, so both the output
+# location and start command need to be set explicitly.
+
+[provider]
+language = "node"
+
+[build]
+outputDir = ".output"
+
+[start]
+cmd = "node .output/server/index.mjs"
